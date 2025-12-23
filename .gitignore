@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Streamlit
+.streamlit/
+
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Secrets & local files
+.env
+*.pdf
+
+# Git noise
+.bash_history
+.cache/
+.emulator_console_auth_token
+.gitconfig
